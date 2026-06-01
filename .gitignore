@@ -1,0 +1,28 @@
+# Personal secrets & configurations
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.staging
+
+# Giant dataset assets & embeddings (Exceeds GitHub's 100MB limit)
+data/
+Embeddings/
+
+# Python compilation and execution caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# System-specific files
+.DS_Store
+Thumbs.db
